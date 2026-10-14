@@ -5,6 +5,15 @@ Steps for Oct 13, 2026
 Today I will learn how to get Ubuntu and Window VMS on GNS3
 
 Tmr
+
+Oct 14, 2026
+Today I was learning how to set up switches and get ips from the router via dhcp
+
+Tmr
+follow
+https://www.youtube.com/watch?v=a7syAbkoAT0
+For Switches and VLANS
+
 Get IP on Ubuntu Server
 Get Windows Server running there to
 
