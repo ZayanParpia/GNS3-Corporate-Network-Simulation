@@ -16,6 +16,9 @@ For Switches and VLANS
 
 Today I got my configured my switch to have two vlans and saw that devices on different vlans cant connect to one another. 
 
+oct 16, 2026
+Today I downloaded OPN firewall 
+
 Get IP on Ubuntu Server
 Get Windows Server running there to
 
