@@ -19,9 +19,17 @@ Today I got my configured my switch to have two vlans and saw that devices on di
 oct 16, 2026
 Today I downloaded OPN firewall 
 
+oct 17, 2026
+Today I got OPNsense firewall to get into the terminal and next session 
+
+NEXT STEPS FOR Oct 18, 2026
+learn to configure the firewall and for all learn layers of operation
+
+Then Learn to configure the switch 
+
+Then learn to configure for VLANS 
+
+
 Get IP on Ubuntu Server
 Get Windows Server running there to
 
-Then learn firewalls
-
-Learn how switches work and how to configure them 
