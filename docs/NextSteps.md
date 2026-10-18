@@ -25,6 +25,9 @@ Today I got OPNsense firewall to get into the terminal and next session
 NEXT STEPS FOR Oct 18, 2026
 learn to configure the firewall and for all learn layers of operation
 
+Oct 18, 2026
+Today I learned about switch conf and now I will start the main GNS3 project
+
 Then Learn to configure the switch 
 
 Then learn to configure for VLANS 
