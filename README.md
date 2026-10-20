@@ -12,7 +12,7 @@ Build a mini-corporate network in GNS3 complete with isolated departments, a fir
 ## 🛠️ Free Tooling & Appliance Notes
 Real Cisco IOS images require paid licenses; the following open-source and free tools cover the exact same architectural concepts and industry standards:
 
-* **Router:** VyOS
+* **Router:** C7200 Router
 * **VLAN Switch:** Open vSwitch
 * **Firewall:** OPNsense
 * **Servers & Clients:** Ubuntu / Alpine Docker containers or VMs
@@ -79,7 +79,7 @@ Real Cisco IOS images require paid licenses; the following open-source and free 
 
 ---
 
-## 📚 What You'll Learn
+## 📚 What I Learned
 
 * **Architectural Models:** Mapping the OSI 7-Layer and TCP/IP models directly to captured traffic frames.
 * **Switching & Routing:** VLAN segmentation, 802.1Q trunking, IP addressing, subnetting, and inter-VLAN routing.
@@ -88,18 +88,4 @@ Real Cisco IOS images require paid licenses; the following open-source and free 
 * **System Administration:** Windows and Linux command-line tools, SSH key management, and security hardening.
 * **Packet Capture & Troubleshooting:** Custom Wireshark display filters, inspecting protocol handshakes, and methodical network troubleshooting.
 
----
 
-## 🔗 Free Learning Resources
-
-| Resource | Description / Content | URL |
-| :--- | :--- | :--- |
-| **Jeremy's IT Lab** | Free complete CCNA course covering routing & switching fundamentals. | [YouTube](https://www.youtube me.com) |
-| **Professor Messer** | Network+ training series covering OSI, subnets, and protocol ports. | [YouTube](https://www.professormesser.com) |
-| **GNS3 Documentation** | Official guides and appliance marketplace downloads. | [gns3.com](https://www.gns3.com) |
-| **Appliance Docs** | Official guides for VyOS, OPNsense, and Open vSwitch. | Official Vendor Sites |
-| **Nmap Network Scanning** | Free online book by Gordon Lyon (Fyodor). | [nmap.org/book](https://nmap.org/book/) |
-| **Wireshark Analysis** | Official Wireshark User Guide & Chris Greer packet analysis tutorials. | [YouTube / Web](https://www.wireshark.org/docs/) |
-| **Linux Journey** | Free interactive tutorials covering fundamental Linux navigation & commands. | [linuxjourney.com](https://linuxjourney.com) |
-| **Cisco Networking Academy** | Free introductory networking courses ("Networking Basics"). | [netacad.com](https://www.netacad.com) |
-| **TryHackMe** | Interactive, browser-based hands-on rooms for Nmap, Wireshark, and networking. | [tryhackme.com](https://tryhackme.com) |
