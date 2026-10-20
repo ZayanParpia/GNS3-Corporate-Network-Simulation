@@ -33,6 +33,7 @@ Then Learn to configure the switch
 Then learn to configure for VLANS 
 
 
-Get IP on Ubuntu Server
-Get Windows Server running there to
+
+Steps for Oct 21, 2026
+Attach Router to switch and learn about 802.1Q tagging and assign look at use case for router here
 
