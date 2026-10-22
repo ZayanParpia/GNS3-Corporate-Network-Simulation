@@ -42,3 +42,8 @@ Configured trunk ports for VLANS
 
 Configured Tags for each vlan
 
+Configured ips for each vlan
+
+next steps
+
+configure ips for the vpcs
