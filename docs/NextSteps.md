@@ -37,3 +37,5 @@ Then learn to configure for VLANS
 Steps for Oct 21, 2026
 Attach Router to switch and learn about 802.1Q tagging and assign look at use case for router here
 
+Oct 22, 2026
+Configured trunk ports for VLANS
