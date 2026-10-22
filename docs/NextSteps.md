@@ -39,3 +39,6 @@ Attach Router to switch and learn about 802.1Q tagging and assign look at use ca
 
 Oct 22, 2026
 Configured trunk ports for VLANS
+
+Configured Tags for each vlan
+
