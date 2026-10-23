@@ -47,3 +47,6 @@ Configured ips for each vlan
 next steps
 
 configure ips for the vpcs
+
+Oct 23, 2026
+Configured SUBNETS for vlans 
