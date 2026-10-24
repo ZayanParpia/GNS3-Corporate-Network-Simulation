@@ -52,3 +52,12 @@ Oct 23, 2026
 Configured SUBNETS for vlans 
 
 Had trouble getting vlan 10 nodes to ping eachother, finally fixed that after moving vlan 10 to eth11 & eth12
+
+Create problems faced doc and edit README
+
+Next Steps
+
+Set up DHCP server on VLANS 
+
+Oct 24, 2026
+Configured DHCP server for vlans
