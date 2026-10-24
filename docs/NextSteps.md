@@ -61,3 +61,8 @@ Set up DHCP server on VLANS
 
 Oct 24, 2026
 Configured DHCP server for vlans
+- Created DHCP Pools
+
+NEXT STEPS
+See why dhcp pool isn't assigning ips 
+
