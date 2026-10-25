@@ -66,3 +66,6 @@ Configured DHCP server for vlans
 NEXT STEPS
 See why dhcp pool isn't assigning ips 
 
+today I tried to Fix the DHCP not assigning ips
+
+try to watch tutorial about it 
