@@ -69,3 +69,7 @@ See why dhcp pool isn't assigning ips
 today I tried to Fix the DHCP not assigning ips
 
 try to watch tutorial about it 
+
+Figured out why dhcp pool wasn't working 
+
+later on add to document about how switch wasn't working and you tried by putting a default switch and then dhcp and all
