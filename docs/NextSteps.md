@@ -73,3 +73,7 @@ try to watch tutorial about it
 Figured out why dhcp pool wasn't working 
 
 later on add to document about how switch wasn't working and you tried by putting a default switch and then dhcp and all
+
+oct 27, 2026
+Today I finally fixed the DHCP pool configurations,
+I just needed the trunk ports and dot1q configured to eat interface from the DHCP server
