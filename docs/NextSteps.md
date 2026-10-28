@@ -80,3 +80,4 @@ I just needed the trunk ports and dot1q configured to eat interface from the DHC
 
 oct 28, 2026
 Configured IP for ubuntu cli
+Attached Firewall to NAT and got interface up and running
