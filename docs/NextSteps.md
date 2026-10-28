@@ -77,3 +77,6 @@ later on add to document about how switch wasn't working and you tried by puttin
 oct 27, 2026
 Today I finally fixed the DHCP pool configurations,
 I just needed the trunk ports and dot1q configured to eat interface from the DHCP server
+
+oct 28, 2026
+Configured IP for ubuntu cli
