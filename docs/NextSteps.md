@@ -81,3 +81,12 @@ I just needed the trunk ports and dot1q configured to eat interface from the DHC
 oct 28, 2026
 Configured IP for ubuntu cli
 Attached Firewall to NAT and got interface up and running
+
+make Problems Encounterd doc
+
+Firewall rules
+
+Oct 29, 2026
+Today I configured the rules for the firewall to allow port 80 and 443
+next Session
+Set up web server on ubuntu 
