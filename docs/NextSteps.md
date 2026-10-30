@@ -89,4 +89,6 @@ Firewall rules
 Oct 29, 2026
 Today I configured the rules for the firewall to allow port 80 and 443
 next Session
+Try to get NAT working for pinging
+
 Set up web server on ubuntu 
