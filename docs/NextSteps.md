@@ -95,4 +95,17 @@ Try to get NAT working for pinging
 Nov 1, 2026
 I can ping 8.8.8.8 now 
 
+For how I did it do configured pipeline on notes 
+
+
 Set up web server on ubuntu 
+
+At end try to list commands and rebuild it with instructions
+
+Problem ran into : NAT not working
+How I tested it
+ 
+NEXT STEPS
+Try to get apt update working, set up DNS and look at it 
+
+read this full docs for scouting out what i learned and all 
