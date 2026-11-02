@@ -110,4 +110,6 @@ Try to get apt update working, set up DNS and look at it
 
 Try to get APT install working
 
+USE WIP
+
 read this full docs for scouting out what i learned and all 
