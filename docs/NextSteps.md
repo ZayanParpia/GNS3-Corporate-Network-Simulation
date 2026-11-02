@@ -108,4 +108,6 @@ How I tested it
 NEXT STEPS
 Try to get apt update working, set up DNS and look at it 
 
+Try to get APT install working
+
 read this full docs for scouting out what i learned and all 
