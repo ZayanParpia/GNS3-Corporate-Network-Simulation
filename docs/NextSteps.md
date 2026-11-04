@@ -118,3 +118,11 @@ Error reading from server, renote end closed cconnection
 USE WIP
 
 read this full docs for scouting out what i learned and all 
+
+ping 8.8.8.8 not working on vlan 10
+
+Fixed pinging 8.8.8.8 not working 
+
+Try to get vm ubuntu on it
+
+Try to get internet working ubuntu vm
