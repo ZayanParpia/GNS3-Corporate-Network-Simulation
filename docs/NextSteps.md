@@ -126,3 +126,5 @@ Fixed pinging 8.8.8.8 not working
 Try to get vm ubuntu on it
 
 Try to get internet working ubuntu vm
+
+Tried to get ubuntu to access internet and dhcp on vlan 10
