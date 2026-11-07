@@ -128,3 +128,10 @@ Try to get vm ubuntu on it
 Try to get internet working ubuntu vm
 
 Tried to get ubuntu to access internet and dhcp on vlan 10
+
+Remake ubuntu vm
+ 
+Use doc in history 
+
+Got IP dhcp on Ubuntu
+Try to get ping working next period
