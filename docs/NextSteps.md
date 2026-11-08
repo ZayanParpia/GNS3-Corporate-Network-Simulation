@@ -135,3 +135,5 @@ Use doc in history
 
 Got IP dhcp on Ubuntu
 Try to get ping working next period
+
+Got ping 8.8.8.8 working on ubuntu
