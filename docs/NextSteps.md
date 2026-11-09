@@ -137,3 +137,11 @@ Got IP dhcp on Ubuntu
 Try to get ping working next period
 
 Got ping 8.8.8.8 working on ubuntu
+
+it can ping other devices on vpc, default gateway
+
+Got Ping and DHCP working on ubuntu by chaning netplan file to just have dhcp and put host only on VMNET2 with dhcp and subnet ip something else 
+
+
+
+AT END WRITE OUT PROBLEMS FACED AND ALL 
