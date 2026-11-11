@@ -142,6 +142,14 @@ it can ping other devices on vpc, default gateway
 
 Got Ping and DHCP working on ubuntu by chaning netplan file to just have dhcp and put host only on VMNET2 with dhcp and subnet ip something else 
 
+i learned i must on router then on ubuntu
 
+NEXT STEPS
 
-AT END WRITE OUT PROBLEMS FACED AND ALL 
+Set up sudo apt 
+
+Set up firewall
+
+set up port forwarding and firewall to allow pinging from external 
+
+AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND ALL 
