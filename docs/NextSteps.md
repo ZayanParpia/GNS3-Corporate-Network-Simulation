@@ -156,4 +156,7 @@ Get Web Gui Working
 
 set up port forwarding and firewall to allow pinging from external 
 
+Next Steps
+Try to get LAN and WAN working
+
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND ALL 
