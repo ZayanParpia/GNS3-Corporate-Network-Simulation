@@ -150,6 +150,10 @@ Set up sudo apt
 
 Set up firewall
 
+Next Steps
+
+Get Web Gui Working
+
 set up port forwarding and firewall to allow pinging from external 
 
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND ALL 
