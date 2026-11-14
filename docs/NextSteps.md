@@ -161,5 +161,11 @@ Try to get LAN and WAN working
 
 Try to see if you can allow private networks
 
+
 Got OPNSENSE GUI working
+
+Got Simple Web Server Running on  ubuntu
+next steps
+Get Port Fowardingworking on it
+
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND ALL 
