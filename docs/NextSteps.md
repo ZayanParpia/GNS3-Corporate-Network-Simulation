@@ -159,4 +159,7 @@ set up port forwarding and firewall to allow pinging from external
 Next Steps
 Try to get LAN and WAN working
 
+Try to see if you can allow private networks
+
+Got OPNSENSE GUI working
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND ALL 
