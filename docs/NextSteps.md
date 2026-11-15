@@ -168,4 +168,8 @@ Got Simple Web Server Running on  ubuntu
 next steps
 Get Port Fowardingworking on it
 
+Next session try to get public ip on OPNsense
+
+Right 
+
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND ALL 
