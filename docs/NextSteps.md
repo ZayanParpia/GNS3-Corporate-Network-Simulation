@@ -166,10 +166,16 @@ Got OPNSENSE GUI working
 
 Got Simple Web Server Running on  ubuntu
 next steps
+
+Fix dhcp ip on ubuntu 
+then 
+
 Get Port Fowardingworking on it
 
 Next session try to get public ip on OPNsense
 
 Right 
 
-AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND ALL 
+Tried to get ping 8.8.8.8 working ubuntu
+
+AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND UPLOAD GNS3 FILES
