@@ -178,4 +178,12 @@ Right
 
 Tried to get ping 8.8.8.8 working ubuntu
 
+Its ubuntu vm ware 100%
+check for gemini 
+
+Fixed pinging 8.8.8.8 not working
+had to do with VMware and changing dns settings and vtnet check that
+
+Next session check configuration of vm and add snapshot 
+
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND UPLOAD GNS3 FILES
