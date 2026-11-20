@@ -186,5 +186,9 @@ had to do with VMware and changing dns settings and vtnet check that
 
 Next session check configuration of vm and add snapshot 
 
+Connect it to firewall
+
+Try to get website working on lan
+
 Try to get web server working for port forwarding 
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND UPLOAD GNS3 FILES
