@@ -68,5 +68,3 @@ Default rule on every interface is **deny all**, with explicit allows above it a
 - **Network Security:** Least-privilege tiered segmentation, stateful rules, single-point outbound NAT, an isolated DMZ, and Nmap validation of controls.
 - **System Administration:** Windows and Linux CLI tools, SSH key management, and hardening.
 - **Troubleshooting:** Wireshark display filters, handshake inspection, and using firewall logs to diagnose blocked flows.
-
----
