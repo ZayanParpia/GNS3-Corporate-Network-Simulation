@@ -70,5 +70,3 @@ Default rule on every interface is **deny all**, with explicit allows above it a
 - **Troubleshooting:** Wireshark display filters, handshake inspection, and using firewall logs to diagnose blocked flows.
 
 ---
-
-**Rating: 8/10**, since the design stays strong and far easier to build, but it no longer demonstrates exposing a service to the Internet.
