@@ -193,5 +193,9 @@ Try to get website working on lan
 GNS3 having issues again, 
 Try to get ping 8.8.8.8 working and then write rules for LAN
 
+Ip conflicts?
+
+Fixed Ping 8.8.8.8
+
 Try to get web server working for port forwarding 
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND UPLOAD GNS3 FILES
