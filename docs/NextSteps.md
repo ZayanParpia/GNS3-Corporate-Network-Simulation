@@ -198,4 +198,6 @@ Ip conflicts?
 Fixed Ping 8.8.8.8
 
 Try to get web server working for port forwarding 
+
+I think i need to redo the infrastructure so that the traffic goes to firewall and not router 
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND UPLOAD GNS3 FILES
