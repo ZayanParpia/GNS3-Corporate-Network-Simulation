@@ -199,5 +199,7 @@ Fixed Ping 8.8.8.8
 
 Try to get web server working for port forwarding 
 
+Created VLANS from OPNSENSE and next session get all of vlans and see if internet can ping inside 
+
 I think i need to redo the infrastructure so that the traffic goes to firewall and not router 
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND UPLOAD GNS3 FILES
