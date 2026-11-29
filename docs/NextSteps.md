@@ -205,4 +205,5 @@ I think i need to redo the infrastructure so that the traffic goes to firewall a
 
 Trying to create multiple VLANS 
 
+Today I learned about how it works on vtnet0
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND UPLOAD GNS3 FILES
