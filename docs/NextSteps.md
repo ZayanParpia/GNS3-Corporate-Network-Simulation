@@ -203,7 +203,11 @@ Created VLANS from OPNSENSE and next session get all of vlans and see if interne
 
 I think i need to redo the infrastructure so that the traffic goes to firewall and not router 
 
+Try to switch vlan tagging on openvswitch
+
 Trying to create multiple VLANS 
+
+WIP: VLANS 
 
 Today I learned about how it works on vtnet0
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND UPLOAD GNS3 FILES
