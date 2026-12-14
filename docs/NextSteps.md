@@ -209,5 +209,8 @@ Trying to create multiple VLANS
 
 WIP: VLANS 
 
+DEC 14, 2026
+After taking a pause i came back with a new approach
+
 Today I learned about how it works on vtnet0
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND UPLOAD GNS3 FILES
