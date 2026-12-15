@@ -213,4 +213,14 @@ DEC 14, 2026
 After taking a pause i came back with a new approach
 
 Today I learned about how it works on vtnet0
+
+NEXT STEPS
+
+Dec 15, 2026
+Created Management Server on VLAN 99 and can ssh into servers
+CREATE RULES FOR MANAGEMENT 
+
+
+AFTER ROUTING LOOK AT STEPS FOR TESTING AND THEN CREATE SIEM COOERLATION ON MANAGEMENT 
+
 AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND UPLOAD GNS3 FILES
