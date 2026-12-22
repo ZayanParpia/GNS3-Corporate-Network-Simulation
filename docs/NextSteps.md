@@ -234,6 +234,7 @@ Today i got wazuh agent on server
 NEXT STEPS FOR DEC 22, 2026
 
 Make sure agent is sending traffic to server
+
 Make sure ssh is only allowed from management
 List out video demo
 Attach Opnsense Firewall 
