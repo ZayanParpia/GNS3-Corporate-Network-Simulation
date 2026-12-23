@@ -235,6 +235,23 @@ NEXT STEPS FOR DEC 22, 2026
 
 Make sure agent is sending traffic to server
 
+NEXT STEPS FOR DEC 23, 2026
+ 
+Collect Screenshots of
+Router Config ✅
+Switch Config ✅
+
+______________
+  
+Video Demo
+DHCP DEMO ✅
+SIEM DEMO
+VLAN ISOLATION  ✅
+VLAN USER TO SERVER NO SSH 
+SSH DEMO 
+
+Diagram 
+
 Make sure ssh is only allowed from management
 List out video demo
 Attach Opnsense Firewall 
