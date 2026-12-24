@@ -247,26 +247,27 @@ Video Demo
 DHCP DEMO ✅
 SIEM DEMO
 VLAN ISOLATION  ✅
-VLAN USER TO SERVER NO SSH 
-SSH DEMO 
+
+Next Session for Dec 25, 2026
+
+SSH Keys setup
+
+VLAN USER TO SERVER NO SSH & SSH DEMO
+Make sure ssh is only allowed from management
+
+Wazuh 
 
 Diagram 
 
-Make sure ssh is only allowed from management
-List out video demo
-Attach Opnsense Firewall 
+Attach Opnsense Firewall & proof for it existing 
 
-
-MAKE DIAGRAM
-FINALIZE WITH TESTING AND VIDEO DEMO
-
-WAZUH INSTALING
-DONE WAZUH
-
-AFTER THIS DIAGRAM
 THEN WHAT I LEARNED DOC
-REFINE RAEDME
 
+REFINE README.md
+Change repo 
+
+Then Wireshark Capture
+Then put things in GitHub repo like files
 
 AFTER ROUTING LOOK AT STEPS FOR TESTING AND THEN CREATE SIEM COOERLATION ON MANAGEMENT 
 
