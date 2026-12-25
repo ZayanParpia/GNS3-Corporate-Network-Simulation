@@ -250,23 +250,30 @@ VLAN ISOLATION  ✅
 
 Next Session for Dec 25, 2026
 
-SSH Keys setup
+SSH Keys setup ✅
 
-VLAN USER TO SERVER NO SSH & SSH DEMO
-Make sure ssh is only allowed from management
+VLAN USER TO SERVER NO SSH & SSH DEMO ✅
+Make sure ssh is only allowed from management ✅
 
-Wazuh 
+Management to server ✅
+ 
+User to Server  ✅
 
-Diagram 
 
-Attach Opnsense Firewall & proof for it existing 
+Wazuh  ✅
+
+Next Session Dec 26, 2026
+
+Remake Diagram 
+
 
 THEN WHAT I LEARNED DOC
 
 REFINE README.md
 Change repo 
 
-Then Wireshark Capture
+Then Wireshark Capture Three times a week
+
 Then put things in GitHub repo like files
 
 AFTER ROUTING LOOK AT STEPS FOR TESTING AND THEN CREATE SIEM COOERLATION ON MANAGEMENT 

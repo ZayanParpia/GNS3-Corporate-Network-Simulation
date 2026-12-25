@@ -1,15 +1,12 @@
 ![Network diagram](Diagram.png)
 
-# Phase 1: Segmented Corporate Network with a Cisco c7200 Router and OPNsense Firewall
-
-**Core Objective:** Practice Windows and Linux VM management, essential networking commands, VLAN segmentation, firewall policy design, and packet analysis on a simulated GNS3 network.
+**Core Objective:** Practice Windows and Linux VM management, essential networking commands, VLAN segmentation and packet analysis on a simulated GNS3 network.
 
 ## 🎯 Project Goal
-Build a mini-corporate network in GNS3 with three segments: **Users (VLAN 10)**, **Management (VLAN 99)** and **Servers (VLAN 20)**. A Cisco c7200 router sits at the edge, with an OPNsense firewall after it. The design goal is **outbound-only** Internet access.
+Build a mini-corporate network in GNS3 with three segments: **Users (VLAN 10)**, **Management (VLAN 99)** and **Servers (VLAN 20)**. A Cisco c7200 router sits at the edge. The design goal is **outbound-only** Internet access.
 
 ## 🛠️ Free Tooling
 - **Router (inter-VLAN routing and DHCP):** Cisco c7200
-- **Firewall:** OPNsense (placed after the router)
 - **VLAN Switch:** Open vSwitch
 - **Virtualization:** VMware, running Ubuntu VMs for Users, Management and Servers
 - **Quick Troubleshooting:** One VPCS (VPC) in each VLAN
@@ -22,7 +19,6 @@ Build a mini-corporate network in GNS3 with three segments: **Users (VLAN 10)**,
                           |
                [ Cisco c7200 Router ]
                           |
-               [ OPNsense Firewall ]
                           |  (VLANs 10, 20, 99)
                  [ Open vSwitch ]
            /              |              \
@@ -55,7 +51,6 @@ Build a mini-corporate network in GNS3 with three segments: **Users (VLAN 10)**,
 - ICMP (ping and traceroute)
 - 802.1Q VLAN tags on the trunk link
 - SSH (encrypted) compared with HTTP (cleartext)
-- Firewall-blocked traffic (SYN with no reply, or RST)
 
 ## 🔑 SSH Keys (In Progress)
 - Generate key pairs with `ssh-keygen`
@@ -93,6 +88,6 @@ Output of `ovs-vsctl show`, with the bridges, ports, VLAN tags and trunk.
 - **Architecture:** Mapping OSI and TCP/IP layers to captured frames.
 - **Switching & Routing:** VLAN segmentation, 802.1Q trunking, subnetting, and router-on-a-stick.
 - **Core Services:** DHCP, ARP, and DNS behavior.
-- **Network Security:** Least-privilege segmentation and firewall policy design.
+- **Network Security:** Least-privilege segmentation 
 - **System Administration:** Windows and Linux CLI tools, SSH key management, and hardening.
 - **Troubleshooting:** Wireshark display filters and handshake inspection.
