@@ -226,7 +226,8 @@ For more detailed documentation, see the files in the `/docs` directory.
 | Document | Description |
 |---|---|
 | [Troubleshooting](docs/Troubleshooting.md) | Problems encountered throughout development, troubleshooting approaches, and implementation decisions. |
-| [What I Learned](docs/what%20i%20learned.md) | Detailed breakdown of the networking, virtualization, infrastructure, and technical skills developed during this project. |
+| [What I Learned](docs/What%20I%20learned.md) | Detailed breakdown of the networking, virtualization, infrastructure, and technical skills developed during this project. |
+
 
 
 **Project Focus:** Networking Fundamentals • Infrastructure • Virtualization • VLAN Segmentation • Linux Administration • Packet Analysis • Network Security
