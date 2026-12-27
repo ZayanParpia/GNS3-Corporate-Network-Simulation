@@ -52,3 +52,5 @@ Throughout this project, I developed practical knowledge of networking, infrastr
 
 \- \*\*Technical Research:\*\* Improved my ability to find documentation, understand unfamiliar configurations, and apply solutions independently.
 
+
+
