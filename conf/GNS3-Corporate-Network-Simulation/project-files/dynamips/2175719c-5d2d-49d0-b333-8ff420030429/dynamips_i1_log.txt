@@ -1,0 +1,65 @@
+2026-12-14T19:44:43.385Z HYPERVISOR: Release 0.2.25-amd64/Linux (tag 2023010200)
+2026-12-14T19:44:43.385Z HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 45405.
+2026-12-14T19:44:43.392Z HYPERVISOR: exec_cmd: hypervisor version 
+2026-12-14T19:44:43.393Z HYPERVISOR: exec_cmd: hypervisor working_dir /home/zayan/GNS3/projects/GNS3-Corporate-Network-Simulation/project-files/dynamips 
+2026-12-14T19:44:43.393Z GENERAL: working_dir=/home/zayan/GNS3/projects/GNS3-Corporate-Network-Simulation/project-files/dynamips
+2026-12-14T19:44:43.393Z HYPERVISOR: exec_cmd: hypervisor working_dir /home/zayan/GNS3/projects/GNS3-Corporate-Network-Simulation/project-files/dynamips/2175719c-5d2d-49d0-b333-8ff420030429 
+2026-12-14T19:44:43.393Z GENERAL: working_dir=/home/zayan/GNS3/projects/GNS3-Corporate-Network-Simulation/project-files/dynamips/2175719c-5d2d-49d0-b333-8ff420030429
+2026-12-14T19:44:43.393Z HYPERVISOR: exec_cmd: vm create DHCP 1 c7200 
+2026-12-14T19:44:43.393Z VM: VM DHCP created.
+2026-12-14T19:44:43.394Z HYPERVISOR: exec_cmd: vm set_con_tcp_port DHCP 5010 
+2026-12-14T19:44:43.394Z HYPERVISOR: exec_cmd: c7200 get_mac_addr DHCP 
+2026-12-14T19:44:43.394Z HYPERVISOR: exec_cmd: vm get_status DHCP 
+2026-12-14T19:44:43.394Z HYPERVISOR: exec_cmd: vm slot_add_binding DHCP 0 0 C7200-IO-FE 
+2026-12-14T19:44:43.395Z HYPERVISOR: exec_cmd: vm set_disk0 DHCP 0 
+2026-12-14T19:44:43.395Z HYPERVISOR: exec_cmd: vm get_status DHCP 
+2026-12-14T19:44:43.395Z HYPERVISOR: exec_cmd: vm set_idle_pc DHCP 0x60630d30 
+2026-12-14T19:44:43.395Z HYPERVISOR: exec_cmd: vm set_ios DHCP /home/zayan/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+2026-12-14T19:44:43.396Z HYPERVISOR: exec_cmd: c7200 set_mac_addr DHCP ca01.0adb.0000 
+2026-12-14T19:44:43.396Z HYPERVISOR: exec_cmd: vm set_nvram DHCP 512 
+2026-12-14T19:44:43.396Z HYPERVISOR: exec_cmd: vm set_ram DHCP 512 
+2026-12-14T19:44:43.396Z HYPERVISOR: exec_cmd: vm get_status DHCP 
+2026-12-14T19:44:43.396Z HYPERVISOR: exec_cmd: vm slot_add_binding DHCP 1 0 PA-GE 
+2026-12-14T19:44:44.637Z HYPERVISOR: exec_cmd: nio create_udp udp-ce26a81f-06bf-45fe-96cc-1409aa5dcd9a 10012 127.0.0.1 10013 
+2026-12-14T19:44:44.846Z HYPERVISOR: exec_cmd: vm slot_add_nio_binding DHCP 0 0 udp-ce26a81f-06bf-45fe-96cc-1409aa5dcd9a 
+2026-12-14T19:44:44.847Z HYPERVISOR: exec_cmd: vm get_status DHCP 
+2026-12-14T19:44:44.933Z HYPERVISOR: exec_cmd: nio create_udp udp-507b104b-8313-42c6-bb89-0855b741f09d 10016 127.0.0.1 10017 
+2026-12-14T19:44:44.934Z HYPERVISOR: exec_cmd: vm slot_add_nio_binding DHCP 1 0 udp-507b104b-8313-42c6-bb89-0855b741f09d 
+2026-12-14T19:44:44.934Z HYPERVISOR: exec_cmd: vm get_status DHCP 
+2026-12-14T19:47:26.518Z HYPERVISOR: exec_cmd: vm create Ghost 0 c7200 
+2026-12-14T19:47:26.518Z VM: VM Ghost created.
+2026-12-14T19:47:26.519Z HYPERVISOR: exec_cmd: vm set_ios Ghost /home/zayan/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+2026-12-14T19:47:26.519Z HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+2026-12-14T19:47:26.526Z HYPERVISOR: exec_cmd: vm set_ghost_file Ghost /home/zayan/GNS3/projects/GNS3-Corporate-Network-Simulation/project-files/dynamips/c7200-adventerprisek9-mz.153-3.XB12.image-512.ghost 
+2026-12-14T19:47:26.528Z HYPERVISOR: exec_cmd: vm set_ram Ghost 512 
+2026-12-14T19:47:26.528Z HYPERVISOR: exec_cmd: vm get_status Ghost 
+2026-12-14T19:47:26.530Z HYPERVISOR: exec_cmd: vm set_config Ghost configs/i0_startup-config.cfg 
+2026-12-14T19:47:26.532Z HYPERVISOR: exec_cmd: vm start Ghost 
+2026-12-14T19:47:27.156Z HYPERVISOR: exec_cmd: vm get_status Ghost 
+2026-12-14T19:47:27.156Z HYPERVISOR: exec_cmd: vm stop Ghost 
+2026-12-14T19:47:27.359Z VM: VM Ghost shutdown.
+2026-12-14T19:47:27.360Z HYPERVISOR: exec_cmd: vm extract_config Ghost 
+2026-12-14T19:47:27.360Z HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+2026-12-14T19:47:27.360Z VM: VM Ghost destroyed.
+2026-12-14T19:47:27.361Z HYPERVISOR: exec_cmd: vm set_ghost_status DHCP 2 
+2026-12-14T19:47:27.361Z HYPERVISOR: exec_cmd: vm set_ghost_file DHCP /home/zayan/GNS3/projects/GNS3-Corporate-Network-Simulation/project-files/dynamips/c7200-adventerprisek9-mz.153-3.XB12.image-512.ghost 
+2026-12-14T19:47:27.362Z HYPERVISOR: exec_cmd: vm get_status DHCP 
+2026-12-14T19:47:27.362Z HYPERVISOR: exec_cmd: vm set_config DHCP configs/i1_startup-config.cfg configs/i1_private-config.cfg 
+2026-12-14T19:47:27.362Z HYPERVISOR: exec_cmd: vm start DHCP 
+2026-12-14T19:47:57.607Z HYPERVISOR: exec_cmd: vm extract_config DHCP 
+2026-12-14T19:48:27.609Z HYPERVISOR: exec_cmd: vm extract_config DHCP 
+2026-12-14T19:52:57.625Z HYPERVISOR: exec_cmd: vm extract_config DHCP 
+2026-12-14T19:55:36.565Z HYPERVISOR: exec_cmd: vm get_status DHCP 
+2026-12-14T19:55:36.568Z HYPERVISOR: exec_cmd: vm stop DHCP 
+2026-12-14T19:55:36.662Z VM: VM DHCP shutdown.
+2026-12-14T19:55:36.663Z HYPERVISOR: exec_cmd: vm extract_config DHCP 
+2026-12-14T19:55:55.806Z HYPERVISOR: exec_cmd: vm set_ghost_status DHCP 2 
+2026-12-14T19:55:55.807Z HYPERVISOR: exec_cmd: vm set_ghost_file DHCP /home/zayan/GNS3/projects/GNS3-Corporate-Network-Simulation/project-files/dynamips/c7200-adventerprisek9-mz.153-3.XB12.image-512.ghost 
+2026-12-14T19:55:55.808Z HYPERVISOR: exec_cmd: vm get_status DHCP 
+2026-12-14T19:55:55.817Z HYPERVISOR: exec_cmd: vm set_config DHCP configs/i1_startup-config.cfg configs/i1_private-config.cfg 
+2026-12-14T19:55:55.817Z HYPERVISOR: exec_cmd: vm start DHCP 
+2026-12-14T20:15:56.186Z HYPERVISOR: exec_cmd: vm extract_config DHCP 
+2026-12-14T20:16:30.858Z HYPERVISOR: exec_cmd: vm get_status DHCP 
+2026-12-14T20:16:30.860Z HYPERVISOR: exec_cmd: vm stop DHCP 
+2026-12-14T20:16:30.979Z VM: VM DHCP shutdown.
+2026-12-14T20:16:30.980Z HYPERVISOR: exec_cmd: vm extract_config DHCP 

@@ -268,15 +268,13 @@ Remake Diagram ✅
 
 NEXT STEPS DEC 27, 2026
 
-THEN WHAT I LEARNED DOC
+THEN WHAT I LEARNED DOC ✅
+Problems Faced ✅
 
-REFINE README.md
-Change repo 
+REFINE README.md ✅
+Change repo  ✅
+Then put things in GitHub repo like files  ✅
+Upload  ✅
 
 Then Wireshark Capture Three times a week
 
-Then put things in GitHub repo like files
-
-AFTER ROUTING LOOK AT STEPS FOR TESTING AND THEN CREATE SIEM COOERLATION ON MANAGEMENT 
-
-AT END WRITE OUT PROBLEMS FACED AND SOLUTIONS DOC AND UPLOAD GNS3 FILES 
