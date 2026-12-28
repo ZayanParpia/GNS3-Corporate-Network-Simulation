@@ -1,6 +1,4 @@
-\##Challenges, Troubleshooting, and Lessons Learned
-
-
+\# A first-level heading
 
 
 
