@@ -276,5 +276,11 @@ Change repo  ✅
 Then put things in GitHub repo like files  ✅
 Upload  ✅
 
+Next Step Dec 28, 2026
+
+Fix problems and all faced formatting. ✅
+
+portfolio site ✅
+
 Then Wireshark Capture Three times a week
 
