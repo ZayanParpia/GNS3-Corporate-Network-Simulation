@@ -1,4 +1,4 @@
-# A first-level heading
+# Troubleshooting
 
 Throughout the development of this project, I encountered several technical challenges that required troubleshooting, research, and adjustments to my original design.
 
